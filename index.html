@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naziv Vaše Firme | Početna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigacija -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#pocetna" class="logo">
+                <!-- Ovde možete staviti <img src="logo.png" alt="Logo firme"> umesto teksta -->
+                Moja<span>Firma</span>
+            </a>
+            <nav aria-label="Glavna navigacija">
+                <ul class="nav-links">
+                    <li><a href="#pocetna">Početna</a></li>
+                    <li><a href="#o-nama">O nama</a></li>
+                    <li><a href="#usluge">Naše usluge</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Glavni sadržaj -->
+    <main>
+        <!-- Početna (Hero) sekcija -->
+        <section id="pocetna" class="hero">
+            <div class="container">
+                <h1>Profesionalna rešenja za vaše poslovanje</h1>
+                <p>Pomažemo vam da unapredite svoj biznis uz pouzdanu podršku i vrhunski kvalitet usluga.</p>
+                <a href="#kontakt" class="btn">Kontaktirajte nas</a>
+            </div>
+        </section>
+
+        <!-- Sekcija: O nama -->
+        <section id="o-nama" class="section">
+            <div class="container">
+                <h2>O nama</h2>
+                <p class="section-intro">
+                    Mi smo tim stručnjaka posvećen pružanju najboljih rezultata našim klijentima. 
+                    Sa višegodišnjim iskustvom na tržištu, gradimo dugoročne odnose zasnovane na poverenju i kvalitetu.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sekcija: Naše usluge -->
+        <section id="usluge" class="section bg-light">
+            <div class="container">
+                <h2>Naše usluge</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <h3>Usluga 1</h3>
+                        <p>Kratak i jasan opis vaše prve glavne usluge i kako ona pomaže klijentima.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Usluga 2</h3>
+                        <p>Kratak i jasan opis vaše druge usluge, sa fokusom na kvalitet i brzinu isporuke.</p>
+                    </article>
+                    <article class="service-card">
+                        <h3>Usluga 3</h3>
+                        <p>Kratak i jasan opis vaše treće usluge i prednosti koje klijent dobija saradnjom.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcija: Kontakt -->
+        <section id="kontakt" class="section">
+            <div class="container">
+                <h2>Kontakt</h2>
+                <p class="section-intro">Imate pitanje ili želite ponudu? Javite nam se putem telefona, mejla ili forme ispod.</p>
+                
+                <div class="contact-wrapper">
+                    <address class="contact-info">
+                        <p><strong>Adresa:</strong> Ulica i broj 12, 37000 Kruševac</p>
+                        <p><strong>Telefon:</strong> <a href="tel:+381601234567">+381 60 123 4567</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:info@mojafirma.rs">info@mojafirma.rs</a></p>
+                        <p><strong>Radno vreme:</strong> Pon - Pet: 08:00 - 16:00</p>
+                    </address>
+
+                    <form class="contact-form" action="#" method="post">
+                        <label for="ime">Ime i prezime</label>
+                        <input type="text" id="ime" name="ime" required placeholder="Vaše ime">
+
+                        <label for="email">Email adresa</label>
+                        <input type="email" id="email" name="email" required placeholder="vas@email.com">
+
+                        <label for="poruka">Poruka</label>
+                        <textarea id="poruka" name="poruka" rows="4" required placeholder="Kako možemo da vam pomognemo?"></textarea>
+
+                        <button type="submit" class="btn">Pošalji poruku</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Podnožje (Footer) -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 MojaFirma. Sva prava zadržana.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
