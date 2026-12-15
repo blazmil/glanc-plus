@@ -71,6 +71,29 @@ html {
     color: var(--primary-color);
 }
 
+/* Stilovi za hamburger meni (sakriveno na desktopu) */
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: var(--text-color);
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
 /* Početna (Hero) sekcija */
 .hero {
     background: linear-gradient(135deg, #1e3a8a, #3b82f6);
@@ -226,15 +249,52 @@ html {
 /* Prilagođavanje za mobilne telefone */
 @media (max-width: 768px) {
     .nav-container {
-        flex-direction: column;
-        height: auto;
-        padding: 15px 0;
-        gap: 10px;
+        flex-direction: row; /* Logo ostaje levo, ikonica desno */
+        height: 70px;
+        position: relative;
+    }
+
+    .hamburger {
+        display: flex; /* Prikazuje hamburger na mobilnom */
+    }
+
+    nav {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: var(--white);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.08);
+        
+        /* Sakrivanje menija dok se ne klikne */
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
     }
 
     .nav-links {
-        gap: 15px;
-        font-size: 0.95rem;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    /* Otvaranje menija kada je checkbox štikliran */
+    .menu-toggle:checked ~ nav {
+        max-height: 300px;
+    }
+
+    /* Animacija tri linije u znak X kada je meni otvoren */
+    .menu-toggle:checked ~ .hamburger span:nth-child(1) {
+        transform: translateY(8.5px) rotate(45deg);
+    }
+
+    .menu-toggle:checked ~ .hamburger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle:checked ~ .hamburger span:nth-child(3) {
+        transform: translateY(-8.5px) rotate(-45deg);
     }
 
     .hero h1 {
