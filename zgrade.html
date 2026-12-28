@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usluga 1 | Naziv Vaše Firme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigacija -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html#pocetna" class="logo">
+                Moja<span>Firma</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Otvori meni">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav aria-label="Glavna navigacija">
+                <ul class="nav-links">
+                    <li><a href="index.html#pocetna">Početna</a></li>
+                    <li><a href="index.html#o-nama">O nama</a></li>
+                    <li><a href="index.html#usluge">Naše usluge</a></li>
+                    <li><a href="index.html#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Naslov usluge -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Naziv Usluge 1</h1>
+                <p>Kratak podnaslov koji opisuje glavnu prednost ove usluge</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <a href="index.html#usluge" class="back-link">&larr; Nazad na sve usluge</a>
+
+                <!-- Opis i glavna slika -->
+                <div class="service-overview">
+                    <div>
+                        <h2>Detaljan opis usluge</h2>
+                        <p>Ovde napišite sve detalje o prvoj usluzi. Objasnite klijentima kako izgleda proces rada, koju opremu ili materijale koristite i zašto ste pravi izbor za njih.</p>
+                        <p>Možete dodati i drugi pasus sa informacijama o garanciji, brzini izlaska na teren ili posebnim pogodnostima.</p>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co" alt="Prikaz usluge 1" class="service-main-img">
+                    </div>
+                </div>
+
+                <!-- Galerija radova / slika -->
+                <div class="service-gallery">
+                    <h3>Galerija primera</h3>
+                    <div class="gallery-grid">
+                        <img src="https://placehold.co" alt="Primer rada 1">
+                        <img src="https://placehold.co" alt="Primer rada 2">
+                        <img src="https://placehold.co" alt="Primer rada 3">
+                    </div>
+                </div>
+
+                <!-- Cenovnik -->
+                <div class="pricing-section">
+                    <h3>Cenovnik</h3>
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Stavka / Paket</th>
+                                <th>Opis</th>
+                                <th>Cena</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Osnovni paket</strong></td>
+                                <td>Kratak opis šta je uključeno u osnovnu cenu</td>
+                                <td class="price-tag">3.000 RSD</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Standardni paket</strong></td>
+                                <td>Detaljnija usluga sa uključenim materijalom / izlaskom</td>
+                                <td class="price-tag">6.500 RSD</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kompletna usluga</strong></td>
+                                <td>Sveobuhvatno rešenje po sistemu ključ u ruke</td>
+                                <td class="price-tag">Po dogovoru</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Poziv na akciju (Kontakt) -->
+                <div class="cta-box">
+                    <h3>Zainteresovani ste za ovu uslugu?</h3>
+                    <p>Kontaktirajte nas za besplatnu procenu ili zakazivanje termina.</p>
+                    <a href="index.html#kontakt" class="btn">Zakažite ili pošaljite upit</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Podnožje -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 MojaFirma. Sva prava zadržana.</p>
+        </div>
+    </footer>
+
+    <!-- JS za mobilni meni -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.querySelectorAll('.nav-links a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.checked = false;
+            });
+        });
+    </script>
+
+</body>
+</html>
+
