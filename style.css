@@ -346,21 +346,32 @@ html {
 /* Raspored opisa i glavne slike */
 .service-overview {
     display: grid;
-    grid-template-columns: 1.2fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
     gap: 40px;
     align-items: center;
     margin-bottom: 50px;
 }
 
-.service-overview h2 {
+.service-overview h3 {
     text-align: left;
     margin-bottom: 15px;
 }
 
+.service-overview ul {
+  padding-left: 20px;
+}
+
+.service-overview li {
+  margin-bottom: 10px;
+}
+
+/*
 .service-overview p {
     margin-bottom: 15px;
     color: var(--text-muted);
 }
+*/
 
 .service-main-img {
     width: 100%;
